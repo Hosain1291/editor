@@ -1313,6 +1313,58 @@
    "folder": "cl-sen-2001"
   },
   {
+   "id": "cl-senfull-1941",
+   "folder": "cl-senfull-1941"
+  },
+  {
+   "id": "cl-senfull-1945",
+   "folder": "cl-senfull-1945"
+  },
+  {
+   "id": "cl-senfull-1949",
+   "folder": "cl-senfull-1949"
+  },
+  {
+   "id": "cl-senfull-1953",
+   "folder": "cl-senfull-1953"
+  },
+  {
+   "id": "cl-senfull-1957",
+   "folder": "cl-senfull-1957"
+  },
+  {
+   "id": "cl-senfull-1961",
+   "folder": "cl-senfull-1961"
+  },
+  {
+   "id": "cl-senfull-1965",
+   "folder": "cl-senfull-1965"
+  },
+  {
+   "id": "cl-senfull-1969",
+   "folder": "cl-senfull-1969"
+  },
+  {
+   "id": "cl-senfull-1973",
+   "folder": "cl-senfull-1973"
+  },
+  {
+   "id": "cl-senfull-1989",
+   "folder": "cl-senfull-1989"
+  },
+  {
+   "id": "cl-senfull-1993",
+   "folder": "cl-senfull-1993"
+  },
+  {
+   "id": "cl-senfull-1997",
+   "folder": "cl-senfull-1997"
+  },
+  {
+   "id": "cl-senfull-2001",
+   "folder": "cl-senfull-2001"
+  },
+  {
    "id": "cl-reg",
    "folder": "cl-reg"
   },
@@ -3863,6 +3915,266 @@
   {
    "id": "sg-ge-2025",
    "folder": "sg-ge-2025"
+  },
+  {
+   "id": "br-states-1954",
+   "folder": "br-states-1954"
+  },
+  {
+   "id": "br-states-1956",
+   "folder": "br-states-1956"
+  },
+  {
+   "id": "br-states-1960",
+   "folder": "br-states-1960"
+  },
+  {
+   "id": "br-states-1962",
+   "folder": "br-states-1962"
+  },
+  {
+   "id": "br-states-1975",
+   "folder": "br-states-1975"
+  },
+  {
+   "id": "br-states-1979",
+   "folder": "br-states-1979"
+  },
+  {
+   "id": "br-states-1982",
+   "folder": "br-states-1982"
+  },
+  {
+   "id": "br-states",
+   "folder": "br-states"
+  },
+  {
+   "id": "br-municipios",
+   "folder": "br-municipios"
+  },
+  {
+   "id": "br-cam-1954",
+   "folder": "br-cam-1954"
+  },
+  {
+   "id": "br-cam-1958",
+   "folder": "br-cam-1958"
+  },
+  {
+   "id": "br-cam-1962",
+   "folder": "br-cam-1962"
+  },
+  {
+   "id": "br-cam-1966",
+   "folder": "br-cam-1966"
+  },
+  {
+   "id": "br-cam-1970",
+   "folder": "br-cam-1970"
+  },
+  {
+   "id": "br-cam-1974",
+   "folder": "br-cam-1974"
+  },
+  {
+   "id": "br-cam-1978",
+   "folder": "br-cam-1978"
+  },
+  {
+   "id": "br-cam-1982",
+   "folder": "br-cam-1982"
+  },
+  {
+   "id": "br-cam-1986",
+   "folder": "br-cam-1986"
+  },
+  {
+   "id": "br-cam-1990",
+   "folder": "br-cam-1990"
+  },
+  {
+   "id": "br-cam-1994",
+   "folder": "br-cam-1994"
+  },
+  {
+   "id": "br-cam-1998",
+   "folder": "br-cam-1998"
+  },
+  {
+   "id": "br-cam-2002",
+   "folder": "br-cam-2002"
+  },
+  {
+   "id": "br-cam-2006",
+   "folder": "br-cam-2006"
+  },
+  {
+   "id": "br-cam-2010",
+   "folder": "br-cam-2010"
+  },
+  {
+   "id": "br-cam-2014",
+   "folder": "br-cam-2014"
+  },
+  {
+   "id": "br-cam-2018",
+   "folder": "br-cam-2018"
+  },
+  {
+   "id": "br-cam-2022",
+   "folder": "br-cam-2022"
+  },
+  {
+   "id": "br-cam-2026",
+   "folder": "br-cam-2026"
+  },
+  {
+   "id": "br-sen-1954",
+   "folder": "br-sen-1954"
+  },
+  {
+   "id": "br-sen-1958",
+   "folder": "br-sen-1958"
+  },
+  {
+   "id": "br-sen-1962",
+   "folder": "br-sen-1962"
+  },
+  {
+   "id": "br-sen-1966",
+   "folder": "br-sen-1966"
+  },
+  {
+   "id": "br-sen-1970",
+   "folder": "br-sen-1970"
+  },
+  {
+   "id": "br-sen-1974",
+   "folder": "br-sen-1974"
+  },
+  {
+   "id": "br-sen-1978",
+   "folder": "br-sen-1978"
+  },
+  {
+   "id": "br-sen-1982",
+   "folder": "br-sen-1982"
+  },
+  {
+   "id": "br-sen-1986",
+   "folder": "br-sen-1986"
+  },
+  {
+   "id": "br-sen-1990",
+   "folder": "br-sen-1990"
+  },
+  {
+   "id": "br-sen-1994",
+   "folder": "br-sen-1994"
+  },
+  {
+   "id": "br-sen-1998",
+   "folder": "br-sen-1998"
+  },
+  {
+   "id": "br-sen-2002",
+   "folder": "br-sen-2002"
+  },
+  {
+   "id": "br-sen-2006",
+   "folder": "br-sen-2006"
+  },
+  {
+   "id": "br-sen-2010",
+   "folder": "br-sen-2010"
+  },
+  {
+   "id": "br-sen-2014",
+   "folder": "br-sen-2014"
+  },
+  {
+   "id": "br-sen-2018",
+   "folder": "br-sen-2018"
+  },
+  {
+   "id": "br-sen-2022",
+   "folder": "br-sen-2022"
+  },
+  {
+   "id": "br-sen-2026",
+   "folder": "br-sen-2026"
+  },
+  {
+   "id": "br-senfull-1958",
+   "folder": "br-senfull-1958"
+  },
+  {
+   "id": "br-senfull-1962",
+   "folder": "br-senfull-1962"
+  },
+  {
+   "id": "br-senfull-1966",
+   "folder": "br-senfull-1966"
+  },
+  {
+   "id": "br-senfull-1970",
+   "folder": "br-senfull-1970"
+  },
+  {
+   "id": "br-senfull-1974",
+   "folder": "br-senfull-1974"
+  },
+  {
+   "id": "br-senfull-1978",
+   "folder": "br-senfull-1978"
+  },
+  {
+   "id": "br-senfull-1982",
+   "folder": "br-senfull-1982"
+  },
+  {
+   "id": "br-senfull-1986",
+   "folder": "br-senfull-1986"
+  },
+  {
+   "id": "br-senfull-1990",
+   "folder": "br-senfull-1990"
+  },
+  {
+   "id": "br-senfull-1994",
+   "folder": "br-senfull-1994"
+  },
+  {
+   "id": "br-senfull-1998",
+   "folder": "br-senfull-1998"
+  },
+  {
+   "id": "br-senfull-2002",
+   "folder": "br-senfull-2002"
+  },
+  {
+   "id": "br-senfull-2006",
+   "folder": "br-senfull-2006"
+  },
+  {
+   "id": "br-senfull-2010",
+   "folder": "br-senfull-2010"
+  },
+  {
+   "id": "br-senfull-2014",
+   "folder": "br-senfull-2014"
+  },
+  {
+   "id": "br-senfull-2018",
+   "folder": "br-senfull-2018"
+  },
+  {
+   "id": "br-senfull-2022",
+   "folder": "br-senfull-2022"
+  },
+  {
+   "id": "br-senfull-2026",
+   "folder": "br-senfull-2026"
   }
  ]
 }
