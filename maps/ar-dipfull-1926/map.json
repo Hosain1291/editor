@@ -1,0 +1,268 @@
+{
+ "id": "ar-dipfull-1926",
+ "name": "아르헨티나 하원 전체 구성",
+ "subtitle": "1926년 선거 뒤 · 하원 158석 (1926년 + 1924년 당선자) · 과반 80",
+ "tag": "CÁMARA DE DIPUTADOS 1926 · COMPOSICIÓN",
+ "menuCountry": "아르헨티나",
+ "menuGroup": "아르헨티나 하원 (전체 구성)",
+ "cardName": "1926",
+ "yearLink": true,
+ "svg": "../ar-dip-1912/map.svg",
+ "width": 700,
+ "height": 1245.6,
+ "regions": {
+  "AR": "아르헨티나"
+ },
+ "regionAlias": {},
+ "views": [
+  {
+   "key": "all",
+   "name": "1926년",
+   "sub": "1926년 선거 뒤 · 하원 158석 (1926년 + 1924년 당선자) · 과반 80",
+   "regions": [
+    "AR"
+   ],
+   "box": [
+    0,
+    0,
+    700,
+    1245.6
+   ],
+   "big": false
+  }
+ ],
+ "parties": [
+  {
+   "name": "급진시민연합 (UCR)",
+   "color": "#e10019"
+  },
+  {
+   "name": "보수파",
+   "color": "#30d5c8"
+  },
+  {
+   "name": "사회당",
+   "color": "#ff9900"
+  },
+  {
+   "name": "반인물주의 급진시민연합",
+   "color": "#76acdc"
+  },
+  {
+   "name": "통합 급진시민연합",
+   "color": "#a52a2a"
+  },
+  {
+   "name": "Unión Cívica Radical Disidente",
+   "color": "#a52a2a"
+  },
+  {
+   "name": "Unión Cívica Radical Lencinista",
+   "color": "#ff5500"
+  },
+  {
+   "name": "진보민주당",
+   "color": "#005c9e"
+  },
+  {
+   "name": "Unión Cívica Radical Bloquista",
+   "color": "#44944a"
+  }
+ ],
+ "defaultSeats": 1,
+ "seats": {
+  "ar-buenos-aires": 42,
+  "ar-capital-federal": 32,
+  "ar-catamarca": 3,
+  "ar-chaco": 0,
+  "ar-chubut": 0,
+  "ar-corrientes": 7,
+  "ar-cordoba": 15,
+  "ar-entre-rios": 9,
+  "ar-formosa": 0,
+  "ar-jujuy": 2,
+  "ar-la-pampa": 0,
+  "ar-la-rioja": 2,
+  "ar-los-andes": 0,
+  "ar-mendoza": 6,
+  "ar-misiones": 0,
+  "ar-neuquen": 0,
+  "ar-rio-negro": 0,
+  "ar-salta": 3,
+  "ar-san-juan": 3,
+  "ar-san-luis": 3,
+  "ar-santa-cruz": 0,
+  "ar-santa-fe": 19,
+  "ar-santiago-del-estero": 7,
+  "ar-tierra-del-fuego": 0,
+  "ar-tucuman": 5
+ },
+ "names": {
+  "ar-buenos-aires": "부에노스아이레스",
+  "ar-capital-federal": "수도 (부에노스아이레스시)",
+  "ar-catamarca": "카타마르카",
+  "ar-chaco": "차코",
+  "ar-chubut": "추부트",
+  "ar-corrientes": "코리엔테스",
+  "ar-cordoba": "코르도바",
+  "ar-entre-rios": "엔트레리오스",
+  "ar-formosa": "포르모사",
+  "ar-jujuy": "후후이",
+  "ar-la-pampa": "라팜파",
+  "ar-la-rioja": "라리오하",
+  "ar-los-andes": "로스안데스",
+  "ar-mendoza": "멘도사",
+  "ar-misiones": "미시오네스",
+  "ar-neuquen": "네우켄",
+  "ar-rio-negro": "리오네그로",
+  "ar-salta": "살타",
+  "ar-san-juan": "산후안",
+  "ar-san-luis": "산루이스",
+  "ar-santa-cruz": "산타크루스",
+  "ar-santa-fe": "산타페",
+  "ar-santiago-del-estero": "산티아고델에스테로",
+  "ar-tierra-del-fuego": "티에라델푸에고",
+  "ar-tucuman": "투쿠만"
+ },
+ "labels": {
+  "ar-buenos-aires": "Buenos Aires",
+  "ar-capital-federal": "Capital Federal",
+  "ar-catamarca": "Catamarca",
+  "ar-chaco": "Chaco",
+  "ar-chubut": "Chubut",
+  "ar-corrientes": "Corrientes",
+  "ar-cordoba": "Córdoba",
+  "ar-entre-rios": "Entre Ríos",
+  "ar-formosa": "Formosa",
+  "ar-jujuy": "Jujuy",
+  "ar-la-pampa": "La Pampa",
+  "ar-la-rioja": "La Rioja",
+  "ar-los-andes": "Los Andes",
+  "ar-mendoza": "Mendoza",
+  "ar-misiones": "Misiones",
+  "ar-neuquen": "Neuquén",
+  "ar-rio-negro": "Río Negro",
+  "ar-salta": "Salta",
+  "ar-san-juan": "San Juan",
+  "ar-san-luis": "San Luis",
+  "ar-santa-cruz": "Santa Cruz",
+  "ar-santa-fe": "Santa Fe",
+  "ar-santiago-del-estero": "Santiago del Estero",
+  "ar-tierra-del-fuego": "Tierra del Fuego",
+  "ar-tucuman": "Tucumán"
+ },
+ "regionOf": {
+  "ar-buenos-aires": "AR",
+  "ar-capital-federal": "AR",
+  "ar-catamarca": "AR",
+  "ar-chaco": "AR",
+  "ar-chubut": "AR",
+  "ar-corrientes": "AR",
+  "ar-cordoba": "AR",
+  "ar-entre-rios": "AR",
+  "ar-formosa": "AR",
+  "ar-jujuy": "AR",
+  "ar-la-pampa": "AR",
+  "ar-la-rioja": "AR",
+  "ar-los-andes": "AR",
+  "ar-mendoza": "AR",
+  "ar-misiones": "AR",
+  "ar-neuquen": "AR",
+  "ar-rio-negro": "AR",
+  "ar-salta": "AR",
+  "ar-san-juan": "AR",
+  "ar-san-luis": "AR",
+  "ar-santa-cruz": "AR",
+  "ar-santa-fe": "AR",
+  "ar-santiago-del-estero": "AR",
+  "ar-tierra-del-fuego": "AR",
+  "ar-tucuman": "AR"
+ },
+ "presets": [
+  {
+   "name": "실제 구성",
+   "d": {
+    "ar-buenos-aires": {
+     "급진시민연합 (UCR)": 28,
+     "보수파": 14
+    },
+    "ar-capital-federal": {
+     "급진시민연합 (UCR)": 16,
+     "사회당": 16
+    },
+    "ar-catamarca": {
+     "급진시민연합 (UCR)": 2,
+     "보수파": 1
+    },
+    "ar-corrientes": {
+     "보수파": 5,
+     "반인물주의 급진시민연합": 2
+    },
+    "ar-cordoba": {
+     "보수파": 10,
+     "급진시민연합 (UCR)": 2,
+     "사회당": 3
+    },
+    "ar-entre-rios": {
+     "반인물주의 급진시민연합": 6,
+     "급진시민연합 (UCR)": 2,
+     "보수파": 1
+    },
+    "ar-jujuy": {
+     "반인물주의 급진시민연합": 2
+    },
+    "ar-la-rioja": {
+     "급진시민연합 (UCR)": 2
+    },
+    "ar-mendoza": {
+     "Unión Cívica Radical Lencinista": 4,
+     "보수파": 2
+    },
+    "ar-salta": {
+     "보수파": 2,
+     "급진시민연합 (UCR)": 1
+    },
+    "ar-san-juan": {
+     "Unión Cívica Radical Bloquista": 2,
+     "급진시민연합 (UCR)": 1
+    },
+    "ar-san-luis": {
+     "보수파": 2,
+     "급진시민연합 (UCR)": 1
+    },
+    "ar-santa-fe": {
+     "통합 급진시민연합": 6,
+     "급진시민연합 (UCR)": 4,
+     "Unión Cívica Radical Disidente": 6,
+     "진보민주당": 3
+    },
+    "ar-santiago-del-estero": {
+     "통합 급진시민연합": 2,
+     "급진시민연합 (UCR)": 3,
+     "Unión Cívica Radical Disidente": 2
+    },
+    "ar-tucuman": {
+     "보수파": 4,
+     "급진시민연합 (UCR)": 1
+    }
+   }
+  }
+ ],
+ "seatNotes": {
+  "ar-buenos-aires": "1926년 당선 21명 + 1924년 당선 19명 (정원 맞춤)",
+  "ar-capital-federal": "1926년 당선 14명 + 1924년 당선 18명 (정원 맞춤)",
+  "ar-catamarca": "1926년 당선 2명 + 1924년 당선 1명",
+  "ar-corrientes": "1926년 당선 4명 + 1924년 당선 3명",
+  "ar-cordoba": "1926년 당선 6명 + 1924년 당선 9명",
+  "ar-entre-rios": "1926년 당선 6명 + 1924년 당선 3명",
+  "ar-jujuy": "1926년 당선 2명 + 1924년 당선 0명",
+  "ar-la-rioja": "1926년 당선 2명 + 1924년 당선 0명",
+  "ar-mendoza": "1926년 당선 4명 + 1924년 당선 2명 (정원 맞춤)",
+  "ar-salta": "1926년 당선 3명 + 1924년 당선 0명",
+  "ar-san-juan": "1926년 당선 3명 + 1924년 당선 0명",
+  "ar-san-luis": "1926년 당선 0명 + 1924년 당선 3명",
+  "ar-santa-fe": "1926년 당선 9명 + 1924년 당선 9명 (정원 맞춤)",
+  "ar-santiago-del-estero": "1926년 당선 3명 + 1924년 당선 4명",
+  "ar-tucuman": "1926년 당선 4명 + 1924년 당선 1명"
+ }
+}
