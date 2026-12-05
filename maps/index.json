@@ -1257,6 +1257,30 @@
    "folder": "cl-dip-2001"
   },
   {
+   "id": "cl-dip-2005",
+   "folder": "cl-dip-2005"
+  },
+  {
+   "id": "cl-dip-2009",
+   "folder": "cl-dip-2009"
+  },
+  {
+   "id": "cl-dip-2013",
+   "folder": "cl-dip-2013"
+  },
+  {
+   "id": "cl-dip-2017",
+   "folder": "cl-dip-2017"
+  },
+  {
+   "id": "cl-dip-2021",
+   "folder": "cl-dip-2021"
+  },
+  {
+   "id": "cl-dip-2025",
+   "folder": "cl-dip-2025"
+  },
+  {
    "id": "cl-sen-1937",
    "folder": "cl-sen-1937"
   },
@@ -1313,6 +1337,30 @@
    "folder": "cl-sen-2001"
   },
   {
+   "id": "cl-sen-2005",
+   "folder": "cl-sen-2005"
+  },
+  {
+   "id": "cl-sen-2009",
+   "folder": "cl-sen-2009"
+  },
+  {
+   "id": "cl-sen-2013",
+   "folder": "cl-sen-2013"
+  },
+  {
+   "id": "cl-sen-2017",
+   "folder": "cl-sen-2017"
+  },
+  {
+   "id": "cl-sen-2021",
+   "folder": "cl-sen-2021"
+  },
+  {
+   "id": "cl-sen-2025",
+   "folder": "cl-sen-2025"
+  },
+  {
    "id": "cl-senfull-1941",
    "folder": "cl-senfull-1941"
   },
@@ -1365,8 +1413,36 @@
    "folder": "cl-senfull-2001"
   },
   {
+   "id": "cl-senfull-2005",
+   "folder": "cl-senfull-2005"
+  },
+  {
+   "id": "cl-senfull-2009",
+   "folder": "cl-senfull-2009"
+  },
+  {
+   "id": "cl-senfull-2013",
+   "folder": "cl-senfull-2013"
+  },
+  {
+   "id": "cl-senfull-2017",
+   "folder": "cl-senfull-2017"
+  },
+  {
+   "id": "cl-senfull-2021",
+   "folder": "cl-senfull-2021"
+  },
+  {
+   "id": "cl-senfull-2025",
+   "folder": "cl-senfull-2025"
+  },
+  {
    "id": "cl-reg",
    "folder": "cl-reg"
+  },
+  {
+   "id": "cl-dt",
+   "folder": "cl-dt"
   },
   {
    "id": "cl-com",
