@@ -4355,6 +4355,18 @@
   {
    "id": "br-senfull-2026",
    "folder": "br-senfull-2026"
+  },
+  {
+   "id": "bih-entity",
+   "folder": "bih-entity"
+  },
+  {
+   "id": "bih-kanton",
+   "folder": "bih-kanton"
+  },
+  {
+   "id": "bih-opcine",
+   "folder": "bih-opcine"
   }
  ]
 }

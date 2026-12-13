@@ -1,0 +1,72 @@
+{
+ "id": "bih-entity",
+ "name": "보스니아 헤르체고비나 구성체",
+ "subtitle": "두 구성체(entitet)와 브치코 특구",
+ "tag": "BOSNA I HERCEGOVINA · ENTITETI",
+ "menuCountry": "보스니아 헤르체고비나",
+ "menuGroup": "보스니아 헤르체고비나 기본 지도",
+ "menuLabel": "지도를 고르세요",
+ "cardName": "구성체 (3)",
+ "svg": "map.svg",
+ "width": 1000,
+ "height": 982.8,
+ "regions": {
+  "fbih": "보스니아 헤르체고비나 연방",
+  "rs": "스릅스카 공화국",
+  "bd": "브치코 특구"
+ },
+ "regionAlias": {},
+ "views": [
+  {
+   "key": "all",
+   "name": "보스니아 헤르체고비나 전체",
+   "regions": [
+    "fbih",
+    "rs",
+    "bd"
+   ],
+   "box": [
+    0,
+    0,
+    1000,
+    982.8
+   ],
+   "big": true,
+   "sub": "구성체 2 · 특구 1"
+  }
+ ],
+ "parties": [
+  {
+   "name": "선택 1",
+   "color": "#c62828"
+  },
+  {
+   "name": "선택 2",
+   "color": "#1565c0"
+  }
+ ],
+ "defaultSeats": 1,
+ "hideSeatOne": true,
+ "seats": {
+  "bd": 1,
+  "rs": 1,
+  "fbih": 1
+ },
+ "names": {
+  "bd": "브치코 특구",
+  "rs": "스릅스카 공화국",
+  "fbih": "보스니아 헤르체고비나 연방"
+ },
+ "labels": {
+  "bd": "브치코 특구",
+  "rs": "스릅스카 공화국",
+  "fbih": "보스니아 헤르체고비나 연방"
+ },
+ "regionOf": {
+  "bd": "bd",
+  "rs": "rs",
+  "fbih": "fbih"
+ },
+ "presets": [],
+ "linkViews": true
+}
