@@ -75,12 +75,60 @@
  ],
  "parties": [
   {
-   "name": "선택 1",
-   "color": "#c62828"
+   "name": "국민당 (PP)",
+   "color": "#1ca5ee"
   },
   {
-   "name": "선택 2",
-   "color": "#1565c0"
+   "name": "스페인 사회노동당 (PSOE)",
+   "color": "#f11828"
+  },
+  {
+   "name": "복스 (Vox)",
+   "color": "#73cc33"
+  },
+  {
+   "name": "수마르",
+   "color": "#ef4b91"
+  },
+  {
+   "name": "카탈루냐를 위해 함께 (Junts)",
+   "color": "#00c7ae"
+  },
+  {
+   "name": "카탈루냐 공화좌파 (ERC)",
+   "color": "#ffb232"
+  },
+  {
+   "name": "EH 빌두",
+   "color": "#00ac8e"
+  },
+  {
+   "name": "바스크 민족주의당 (EAJ-PNV)",
+   "color": "#4aae4a"
+  },
+  {
+   "name": "갈리시아 민족주의 블록 (BNG)",
+   "color": "#adcfef"
+  },
+  {
+   "name": "카나리아 연합 (CC)",
+   "color": "#ffd700"
+  },
+  {
+   "name": "나바라 인민연합 (UPN)",
+   "color": "#00599b"
+  },
+  {
+   "name": "포데모스 (Podemos)",
+   "color": "#6b1f5f"
+  },
+  {
+   "name": "시민당 (Cs)",
+   "color": "#eb6109"
+  },
+  {
+   "name": "지역주의 정당·기타",
+   "color": "#8a8a8a"
   }
  ],
  "defaultSeats": 1,
