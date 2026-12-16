@@ -1,0 +1,84 @@
+{
+ "id": "mt-1939",
+ "name": "몰타 정부평의회 선거",
+ "subtitle": "1939년 · 10석 · 과반 6 · 2개 선거구 (단기이양식 투표)",
+ "tag": "MALTA 1939 · COUNCIL OF GOVERNMENT",
+ "menuCountry": "몰타",
+ "menuGroup": "몰타 총선",
+ "cardName": "1939",
+ "yearLink": true,
+ "svg": "map.svg",
+ "width": 1187.0,
+ "height": 791.0,
+ "regions": {
+  "MT": "몰타"
+ },
+ "regionAlias": {},
+ "views": [
+  {
+   "key": "all",
+   "name": "전국",
+   "sub": "2개 선거구 · 10석",
+   "regions": [
+    "MT"
+   ],
+   "box": [
+    0,
+    0,
+    1187.0,
+    791.0
+   ],
+   "big": false
+  }
+ ],
+ "parties": [
+  {
+   "name": "국민당",
+   "color": "#1f4fc8"
+  },
+  {
+   "name": "노동당",
+   "color": "#d8232a"
+  },
+  {
+   "name": "헌정당",
+   "color": "#f0a030"
+  }
+ ],
+ "defaultSeats": 5,
+ "seats": {
+  "d1": 5,
+  "d2": 5
+ },
+ "names": {
+  "d1": "제1선거구 (북부·고조)",
+  "d2": "제2선거구 (남부)"
+ },
+ "labels": {
+  "d1": "제1선거구 (북부·고조)",
+  "d2": "제2선거구 (남부)"
+ },
+ "regionOf": {
+  "d1": "MT",
+  "d2": "MT"
+ },
+ "presets": [
+  {
+   "name": "실제 결과",
+   "d": {
+    "d1": {
+     "헌정당": 4,
+     "국민당": 1
+    },
+    "d2": {
+     "국민당": 2,
+     "헌정당": 2,
+     "노동당": 1
+    }
+   }
+  }
+ ],
+ "seatNotes": [
+  "선거구 모양은 위키미디어 선거 결과 지도(PNG)에서 그대로 따옴 · 선거구 이름은 공식 번호가 아니라 지도상 위치로 붙임"
+ ]
+}
