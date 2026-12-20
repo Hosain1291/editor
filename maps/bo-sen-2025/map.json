@@ -1,0 +1,148 @@
+{
+ "name": "볼리비아 상원 선거",
+ "subtitle": "2025년 · 36석 · 과반 19 · 9개 주 × 4석",
+ "tag": "BOLIVIA · SENADO 2025",
+ "menuCountry": "볼리비아",
+ "menuGroup": "볼리비아 상원(원로원) 선거",
+ "cardName": "2025",
+ "yearLink": true,
+ "svg": "../bo-deptos/map.svg",
+ "width": 1000,
+ "height": 1137.0,
+ "regions": {
+  "BO": "볼리비아"
+ },
+ "regionAlias": {},
+ "views": [
+  {
+   "key": "all",
+   "name": "전국",
+   "sub": "9개 주 · 36석",
+   "regions": [
+    "BO"
+   ],
+   "box": [
+    0,
+    0,
+    1000,
+    1137.0
+   ],
+   "big": false
+  }
+ ],
+ "parties": [
+  {
+   "name": "기독민주당",
+   "color": "#0b6e74"
+  },
+  {
+   "name": "자유민주동맹 (LIBRE)",
+   "color": "#e8202a"
+  },
+  {
+   "name": "통합동맹 (Unidad)",
+   "color": "#f5a93a"
+  },
+  {
+   "name": "볼리비아 자치-수마테",
+   "color": "#6a1b75"
+  }
+ ],
+ "defaultSeats": 4,
+ "seats": {
+  "tarija": 4,
+  "chuq": 4,
+  "scz": 4,
+  "beni": 4,
+  "cbba": 4,
+  "potosi": 4,
+  "pando": 4,
+  "oruro": 4,
+  "lapaz": 4
+ },
+ "names": {
+  "tarija": "타리하주",
+  "chuq": "추키사카주",
+  "scz": "산타크루스주",
+  "beni": "베니주",
+  "cbba": "코차밤바주",
+  "potosi": "포토시주",
+  "pando": "판도주",
+  "oruro": "오루로주",
+  "lapaz": "라파스주"
+ },
+ "labels": {
+  "tarija": "타리하",
+  "chuq": "추키사카",
+  "scz": "산타크루스",
+  "beni": "베니",
+  "cbba": "코차밤바",
+  "potosi": "포토시",
+  "pando": "판도",
+  "oruro": "오루로",
+  "lapaz": "라파스"
+ },
+ "regionOf": {
+  "tarija": "BO",
+  "chuq": "BO",
+  "scz": "BO",
+  "beni": "BO",
+  "cbba": "BO",
+  "potosi": "BO",
+  "pando": "BO",
+  "oruro": "BO",
+  "lapaz": "BO"
+ },
+ "presets": [
+  {
+   "name": "실제 결과",
+   "d": {
+    "tarija": {
+     "통합동맹 (Unidad)": 2,
+     "자유민주동맹 (LIBRE)": 1,
+     "기독민주당": 1
+    },
+    "chuq": {
+     "기독민주당": 2,
+     "자유민주동맹 (LIBRE)": 2
+    },
+    "scz": {
+     "자유민주동맹 (LIBRE)": 2,
+     "통합동맹 (Unidad)": 1,
+     "기독민주당": 1
+    },
+    "beni": {
+     "통합동맹 (Unidad)": 2,
+     "자유민주동맹 (LIBRE)": 1,
+     "기독민주당": 1
+    },
+    "cbba": {
+     "기독민주당": 2,
+     "자유민주동맹 (LIBRE)": 1,
+     "볼리비아 자치-수마테": 1
+    },
+    "potosi": {
+     "기독민주당": 3,
+     "자유민주동맹 (LIBRE)": 1
+    },
+    "pando": {
+     "자유민주동맹 (LIBRE)": 2,
+     "기독민주당": 1,
+     "통합동맹 (Unidad)": 1
+    },
+    "oruro": {
+     "기독민주당": 3,
+     "자유민주동맹 (LIBRE)": 1
+    },
+    "lapaz": {
+     "기독민주당": 2,
+     "자유민주동맹 (LIBRE)": 1,
+     "통합동맹 (Unidad)": 1
+    }
+   }
+  }
+ ],
+ "seatNotes": [
+  "2025년 8월 17일 총선 · 주마다 4석(정당 명부 비례)"
+ ]
+}

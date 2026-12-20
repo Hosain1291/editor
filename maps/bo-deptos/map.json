@@ -1,0 +1,80 @@
+{
+ "name": "볼리비아 주(데파르타멘토)",
+ "subtitle": "9개 주 (departamento)",
+ "tag": "BOLIVIA · DEPARTAMENTOS",
+ "menuCountry": "볼리비아",
+ "menuGroup": "볼리비아 기본 지도",
+ "menuLabel": "지도를 고르세요",
+ "cardName": "주 (9)",
+ "svg": "map.svg",
+ "width": 1000,
+ "height": 1137.0,
+ "regions": {
+  "BO": "볼리비아"
+ },
+ "regionAlias": {},
+ "views": [
+  {
+   "key": "all",
+   "name": "전국",
+   "sub": "9개 주",
+   "regions": [
+    "BO"
+   ],
+   "box": [
+    0,
+    0,
+    1000,
+    1137.0
+   ],
+   "big": false
+  }
+ ],
+ "parties": [
+  {
+   "name": "정당 A",
+   "color": "#d8232a"
+  },
+  {
+   "name": "정당 B",
+   "color": "#1f4fc8"
+  }
+ ],
+ "defaultSeats": 1,
+ "hideSeatOne": true,
+ "seats": {},
+ "names": {
+  "tarija": "타리하주",
+  "chuq": "추키사카주",
+  "scz": "산타크루스주",
+  "beni": "베니주",
+  "cbba": "코차밤바주",
+  "potosi": "포토시주",
+  "pando": "판도주",
+  "oruro": "오루로주",
+  "lapaz": "라파스주"
+ },
+ "labels": {
+  "tarija": "타리하",
+  "chuq": "추키사카",
+  "scz": "산타크루스",
+  "beni": "베니",
+  "cbba": "코차밤바",
+  "potosi": "포토시",
+  "pando": "판도",
+  "oruro": "오루로",
+  "lapaz": "라파스"
+ },
+ "regionOf": {
+  "tarija": "BO",
+  "chuq": "BO",
+  "scz": "BO",
+  "beni": "BO",
+  "cbba": "BO",
+  "potosi": "BO",
+  "pando": "BO",
+  "oruro": "BO",
+  "lapaz": "BO"
+ },
+ "presets": []
+}
