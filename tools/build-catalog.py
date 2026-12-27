@@ -32,6 +32,7 @@ idx=json.load(open(os.path.join(R,'index.json')))
 cat=[];done={};thash={};spack={};tpack={};bund={}
 for e in idx['maps']:
     f=e['folder']; mp=os.path.join(R,f,'map.json'); m=json.load(open(mp))
+    if m.get('id')!=e['id']: raise SystemExit(f"{mp}: id가 '{e['id']}'이어야 해요 (메뉴에서 안 열려요)")
     svgrel=m.get('svg','map.svg'); svgp=os.path.normpath(os.path.join(R,f,svgrel))
     h=hashlib.md5(open(mp,'rb').read()+open(svgp,'rb').read()).hexdigest()[:8]
     light={k:v for k,v in m.items() if k not in HEAVY}
