@@ -86,8 +86,10 @@ function renderMenu() {
 
 /* 지도 찾기: 나라·묶음·지도 이름·연도로 걸러요 (띄어 쓴 낱말이 모두 들어간 것만) */
 const Q_ALIAS = { '대만': '중화민국', '타이완': '중화민국', 'taiwan': '중화민국', '한국': '대한민국', '남한': '대한민국', '터키': '튀르키예', '버마': '미얀마', '네덜': '네덜란드' };
+let lastQ = null;
 function filterMenu() {
   const inp = $('#mapSearch'); if (!inp) return;
+  lastQ = inp.value;
   const norm = t => (t || '').toLowerCase().replace(/[·・\s\-–—()]/g, '');
   const toks = inp.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   let hits = 0;
@@ -111,7 +113,7 @@ function filterMenu() {
   });
   const nEl = $('#mapSearchN'); if (nEl) nEl.textContent = toks.length ? (hits ? `${hits}개 찾음` : '찾는 지도가 없어요') : '';
 }
-['input', 'keyup', 'search', 'change', 'compositionend'].forEach(ev => document.addEventListener(ev, e => { if (e.target && e.target.id === 'mapSearch') filterMenu(); }));
+['input', 'keyup', 'search', 'change', 'compositionend'].forEach(ev => document.addEventListener(ev, e => { if (e.target && e.target.id === 'mapSearch' && e.target.value !== lastQ) filterMenu(); }));   // 검색어가 그대로면 다시 그리지 않아요 (카드 첫 클릭이 사라지는 문제)
 document.addEventListener('keydown', e => { if (e.target && e.target.id === 'mapSearch' && e.key === 'Escape') { e.target.value = ''; filterMenu(); } });
 
 function showMenu() {
