@@ -183,7 +183,8 @@ textarea{width:100%;height:110px;font-family:monospace;font-size:11px}
  #side{grid-row:3;overflow:visible}
  #mParties{display:flex;position:absolute;left:0;right:0;top:0;z-index:4;gap:6px;overflow-x:auto;padding:6px 8px;background:linear-gradient(#000000f0,#00000000);scrollbar-width:none}
  #mParties::-webkit-scrollbar{display:none}
- #mParties button{flex:none;display:flex;align-items:center;gap:6px;padding:7px 10px;font-size:14px;background:#020a04e8}
+ #mParties button{flex:none;display:flex;align-items:center;gap:6px;padding:7px 10px;font-size:14px}
+ #mParties button:not(.on){background:#020a04e8}
  #mParties button .sw{width:13px;height:13px;border-radius:2px}
  #mParties button b{font-family:var(--lat);font-size:16px}
  #modeTag{top:52px;font-size:11px}
